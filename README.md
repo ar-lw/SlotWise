@@ -805,7 +805,37 @@ These are identified coverage opportunities, not confirmed application defects.
 
 ---
 
-## 14. Known Limitations
+## 14. Screenshots
+
+The following screenshots highlight the core interfaces and workflows of SlotWise.
+
+### 1. Resources
+
+Displays the available campus resources, allowing members to browse and explore spaces available for booking.
+
+![Resources](docs/screenshots/1-resources.png)
+
+### 2. Resource Management
+
+Shows the administrator interface for adding, editing, and managing campus resources.
+
+![Resource Management](docs/screenshots/2-resource-management.png)
+
+### 3. Dashboard
+
+Provides an overview of booking activity and relevant information based on the user's role.
+
+![Dashboard](docs/screenshots/3-dashboard.png)
+
+### 4. Booking Page
+
+Displays the resource booking interface, where members can select dates and available time slots to make reservations.
+
+![Booking Page](docs/screenshots/4-booking-page.png)
+
+---
+
+## 15. Known Limitations
 
 The following limitations are documented so that the application's current scope and trade-offs are clear.
 
@@ -835,7 +865,7 @@ The following limitations are documented so that the application's current scope
 
 ---
 
-## 15. Design Decisions
+## 16. Design Decisions
 
 ### Why store dates and times as strings?
 
@@ -869,7 +899,7 @@ The backend independently validates every request because client-side validation
 
 ---
 
-## 16. AI-Assisted Development
+## 17. AI-Assisted Development
 
 SlotWise was developed with AI-assisted tools, including Freebuff and CodeZero (using GitHub Copilot).
 
