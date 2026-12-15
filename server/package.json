@@ -1,0 +1,29 @@
+{
+  "name": "slotwise-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SlotWise REST API - resource booking and availability management",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed:admin": "node scripts/seedAdmin.js",
+    "admin:set-password": "node scripts/updateAdminPassword.js",
+    "seed:demo": "node scripts/seedDemo.js",
+    "test": "jest --runInBand --forceExit"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^8.7.6",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.5.1",
+    "slotwise": "file:.."
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}

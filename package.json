@@ -1,0 +1,18 @@
+{
+  "name": "slotwise",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SlotWise - MERN resource booking and availability management",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "start:server": "npm start --prefix server",
+    "seed:admin": "npm run seed:admin --prefix server",
+    "seed:demo": "npm run seed:demo --prefix server",
+    "test": "npm test --prefix server && npm test --prefix client",
+    "test:server": "npm test --prefix server",
+    "test:client": "npm test --prefix client",
+    "build": "npm run build --prefix client"
+  }
+}
